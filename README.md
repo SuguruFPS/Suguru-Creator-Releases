@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/logo.png" alt="Logo Suguru Creator" width="128" height="128">
-</p>
-
 # Suguru Creator
 
 **L'application de bureau dédiée à la création de jeux Roblox avec des agents IA.**
